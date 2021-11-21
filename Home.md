@@ -4,6 +4,24 @@
 
 ## Commands and Instructions
 
+### How to install HUGO
+
+#### Install brew if not already
+```
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+##### Add Homebrew to *PATH*
+
+```
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/tedliu/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+#### install hugo
+
+```
+brew install hugo
+```
+
 ### HUGO command example
 
 ```
