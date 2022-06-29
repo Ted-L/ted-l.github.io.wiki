@@ -46,4 +46,6 @@ hugo new content/en/posts/sgCare_week01.md
 hugo server -t hugo-theme-zzo
 hugo --theme=hugo-theme-zzo --baseUrl="https://Ted-L.github.io/" // disable draft
 hugo --theme=hugo-theme-zzo --baseUrl="https://Ted-L.github.io/" --buildDrafts
+git commit -m "my first blog submission"
+git push
 ```
