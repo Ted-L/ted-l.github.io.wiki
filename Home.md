@@ -42,6 +42,7 @@ the website will be https://ted-l.github.io/
 #### Current template hugo-theme-zzo
 
 ```
+cd /Users/tedl/Documents/Project/hugo/tedblog
 hugo new content/en/posts/sgCare_week01.md
 hugo server -t hugo-theme-zzo
 hugo --theme=hugo-theme-zzo --baseUrl="https://Ted-L.github.io/" // disable draft
