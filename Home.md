@@ -28,7 +28,7 @@ brew install hugo
 hugo new site tedblog //set up new site  
 git clone https://github.com/vaga/hugo-theme-m10c.git themes/m10c //download theme  
 hugo server -t m10c --buildDrafts //build the site locally to try with m10c template
-hugo new post/blog.md //create a blog
+hugo new posts/blog.md //create a blog
 vi content/blog.md //create content
 
 create on GitHub a new repository, name must be [name].github.io
